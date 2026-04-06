@@ -1,0 +1,6 @@
+@AkilliDepo.API_HostAddress = http://localhost:5132
+
+GET {{AkilliDepo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
